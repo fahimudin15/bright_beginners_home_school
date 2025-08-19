@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bright Beginners Home School</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>Bright Beginners</h1>
+                <p>Home School</p>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#academics">Academics</a></li>
+                <li><a href="#facilities">Facilities</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Bright Beginners Home School</h1>
+            <p>Shaping minds, building futures</p>
+            <a href="#contact" class="cta-button">Enroll Now</a>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>About Our School</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Bright Beginners Home School is a nurturing educational environment committed to providing personalized, quality education. Our dedicated educators and supportive learning spaces create an atmosphere where young learners can thrive academically and personally.</p>
+                    <ul class="features">
+                        <li><i class="fas fa-check-circle"></i> Experienced Faculty</li>
+                        <li><i class="fas fa-check-circle"></i> Modern Facilities</li>
+                        <li><i class="fas fa-check-circle"></i> Holistic Education</li>
+                        <li><i class="fas fa-check-circle"></i> Extracurricular Activities</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="school-children-studying-in-a-classroom-WAAGA0.jpg" alt="Students studying in a classroom">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Programs Section - Offering comprehensive educational tracks -->
+    <section id="academics" class="academics-section">
+        <div class="container">
+            <h2>Our Programs</h2>
+            <div class="programs-grid">
+                <!-- Primary Education - Core academic foundation -->
+                <div class="program-card">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Primary</h3>
+                    <p>Comprehensive basic education with a strong foundation in core subjects and moral values.</p>
+                </div>
+                
+                <!-- Islamiyyah - Islamic studies and character development -->
+                <div class="program-card">
+                    <i class="fas fa-mosque"></i>
+                    <h3>Islamiyyah</h3>
+                    <p>In-depth Islamic education covering Quranic studies, Hadith, Fiqh, and Islamic history.</p>
+                </div>
+                
+                <!-- Tahfeez - Quran memorization program -->
+                <div class="program-card">
+                    <i class="fas fa-book-quran"></i>
+                    <h3>Tahfeez</h3>
+                    <p>Specialized Quran memorization program with proper Tajweed and Tafseer studies.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="facilities" class="facilities-section">
+        <div class="container">
+            <h2>Our Facilities</h2>
+            <div class="facilities-grid">
+                <div class="facility">
+                    <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Science Lab">
+                    <h3>Science Labs</h3>
+                </div>
+                <div class="facility">
+                    <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Library">
+                    <h3>Library</h3>
+                </div>
+                <div class="facility">
+                    <img src="https://images.unsplash.com/photo-1541178735493-479c1a27ed24?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Sports">
+                    <h3>Sports Complex</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> No 5 Aliyyu Road, Kinkinau GRA, Kaduna</p>
+                    <p><i class="fas fa-phone"></i> 0814 424 0458</p>
+                    <p><i class="fas fa-envelope"></i> brightbeginners@gmail.com</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" onsubmit="sendWhatsAppMessage(event)">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                    <input type="email" id="email" placeholder="Your Email" required>
+                    <input type="text" id="subject" placeholder="Subject" required>
+                    <textarea id="message" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#academics">Academics</a></li>
+                        <li><a href="#facilities">Facilities</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> No 5 Aliyyu Road, Kinkinau GRA, Kaduna</p>
+                    <p><i class="fas fa-phone"></i> 0814 424 0458</p>
+                    <p><i class="fas fa-envelope"></i> brightbeginners@gmail.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for updates</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Bright Beginners Home School. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="scroll-to-top" title="Go to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="spinner"></div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        function sendWhatsAppMessage(event) {
+            event.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+            
+            // Format the message
+            const whatsappMessage = `*New Contact Form Submission*%0A%0A` +
+                                  `*Name:* ${name}%0A` +
+                                  `*Email:* ${email}%0A` +
+                                  `*Subject:* ${subject}%0A` +
+                                  `*Message:*%0A${message}`;
+            
+            // Replace '1234567890' with your WhatsApp number (with country code, without '+')
+            const phoneNumber = '2348108586227'; // Example: 234 for Nigeria, followed by your number without the first 0
+            
+            // Open WhatsApp with the pre-filled message
+            window.open(`https://wa.me/${phoneNumber}?text=${whatsappMessage}`, '_blank');
+            
+            // Optional: Reset the form
+            event.target.reset();
+        }
+    </script>
+</body>
+</html>
